@@ -1,0 +1,27 @@
+[project]
+name = "sonikeys"
+version = "0.1.0"
+description = "Acoustic keystroke recognition: record typing, train a model, predict keys from sound"
+readme = "README.md"
+authors = [
+    { name = "Paul Tal", email = "45326403+katistix@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "pyqtgraph>=0.14.0",
+    "pyside6>=6.12.0",
+    "scipy>=1.18.1",
+    "sounddevice>=0.5.6",
+    "soundfile>=0.14.0",
+    "torch>=2.15.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[project.scripts]
+sonikeys-collect = "sonikeys.collect:main"
+sonikeys-train = "sonikeys.train:main"
+sonikeys-listen = "sonikeys.listen:main"
